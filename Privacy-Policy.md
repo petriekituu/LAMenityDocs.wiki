@@ -17,4 +17,4 @@ You can turn off location tracking at any time in your device settings. If you d
 
 ## 4. Data Sharing with Third Parties
 *** Location* - User location is shared with third parties for advertising purposes.
- - [[text](url)](https://policies.google.com/privacy)
+ - [[Google Privacy Policy](url)](https://policies.google.com/privacy)
